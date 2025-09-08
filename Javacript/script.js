@@ -1,4 +1,4 @@
-const apiKey = "cfbb6cd338146975048e3ee8fbd9d640";
+const apiKey = "";
 const cidadeInput = document.querySelector('#cidade-input');
 const pesquisarBtn = document.querySelector('#pesquisar');
 
@@ -51,3 +51,4 @@ cidadeInput.addEventListener("keyup", async (e) => {
         await showWeatherData(city);
     }
 });
+
