@@ -1,31 +1,49 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clima de cidades - Teste</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="./Css/style.css">
-    <script src="./Javacript/script.js" defer></script>
+    <script src="./JavaScript/script.js" defer></script>
 </head>
-<body>
+<body id="corpo">
     <div class="container">
         <div class="form">
-            <h3>Pesquise o clima de alguma cidade:</h3> 
+            <h3>Pesquise o clima de alguma cidade:</h3>
             <div class="input-form">
                 <input type="text" placeholder="Digite o nome de uma cidade" id="cidade-input">
-                <button id="pesquisar">Pesquisar</button>
+                <button id="pesquisar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
             </div>
+        </div>
+        <div id="clima-dados" class="hide">
             <div id="dados">
-                <span id="cidade"></span>
-                <p id="temperatura"><span></span></p>
+                <h2 id="cidade">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span></span>
+                </h2>
+                <p id="temperatura"><span></span>&deg;C</p>
                 <div id="descricao-container">
                     <p id="descricao"></p>
+                    <img src="" alt="condições do tempo" id="clima-icone">
                 </div>
             </div>
             <div id="detalhes">
-                <p id="umidade"><span></span></p>
-                <p id="vento"><span></span></p>
+                <p id="umidade">
+                    <i class="fa-solid fa-droplet"></i>
+                    <span></span>
+                </p>
+                <p id="vento">
+                    <i class="fa-solid fa-wind"></i>
+                    <span></span>
+                </p>
             </div>
+        </div>
+        <div id="error-message" class="hide">
+            <p>Não foi possível encontrar o clima de uma cidade com este nome.</p>
         </div>
     </div>
 </body>
